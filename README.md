@@ -42,10 +42,10 @@
 
 >Features
 
-  ✔ Create student record
-  ✔ Retrieve all students
-  ✔ Retrieve by ID
-  ✔ Update student data
-  ✔ Delete student
-  ✔ JSON document storage
-  ✔ Flexible schema design
+  -Create student record
+  -Retrieve all students
+  -Retrieve by ID
+  -Update student data
+  -Delete student
+  -JSON document storage
+  -Flexible schema design
