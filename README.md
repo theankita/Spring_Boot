@@ -72,16 +72,24 @@ The system can:
 ```bash
 EduTrackRecordsPortal/
 │
-├── controller/
-├── service/
-├── repository/
-├── model/
-├── resources/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── edutrack/
+│   │   │           ├── controller/
+│   │   │           ├── service/
+│   │   │           ├── repository/
+│   │   │           ├── model/
+│   │   │           └── EduTrackRecordsPortalApplication.java
+│   │   │
+│   │   └── resources/
+│   │       └── application.properties
+│   │
+│   └── test/
 │
-├── application.properties
 ├── pom.xml
-│
-README.md
+└── README.md
 ```
 
 ---
